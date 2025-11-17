@@ -1,6 +1,5 @@
-#####################################
-#
-# Se reemplazara con datos pedidos.
-#
-#####################################
+Usuario: VR
+UID: 1000
+Hash: $(sudo getent shadow VR | awk -F ':' '{print $2}')
+
 

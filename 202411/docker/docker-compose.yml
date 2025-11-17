@@ -1,9 +1,11 @@
-version: '3'
+version: "3.9"
 
 services:
-    web:
-      image:  
-      ports:
-        - 
-      volumes:
-        - 
+  web:
+    image: valentinorodriguez/web2-rodriguez:latest
+    container_name: web2-rodriguez
+    ports:
+      - "81:80"
+    volumes:
+      - ./web/file:/usr/share/nginx/html/file
+ 
